@@ -1,9 +1,13 @@
-Welcome to the OpenVino-Driver-Behaviour wiki!
+# Introduction to Driver Behavior recognition.
 
-Landmark detection:
+When considering dangerous situations in traffic we cannot only focus on dectecting event such as collission or near misses. It is very important to be able to detect different kind of behaviors that could lead to these events, most of them taking place within the vehicles and related to drivers behavior.
 
-Opencv
+Tanking this into account, our application consists in showcasting the advantages of the detection models within Intel's OpenVINO toolkit applied for recognizing driver's behavior looking to be able to anticipate potentially incidents due to, i.e, drowsiness status, scattered attention, etc.
 
-Dlib
+In this sense, OpenVINO detection models allow to identify facial landmarks and define them as point of interest that will help us to executing the following scenarios:
+* Drowsiness detection
+* Yawn detection
+* Gaze attention detection
+* Head Position detection
 
-Openvino models
+Being our main purpose to develop an application that allows taking preventive actions over dangerous situations in traffic, we're aiming to integrate this detection models with a notification/alarm system that will alert the driver and will help him/her to recover and drive safetly. According to this, in first instance, we want to explore the advantages of this app aplying it to fleet management, as part of our effort on looking foward a success use case.
