@@ -4,7 +4,7 @@ When considering dangerous situations in traffic we cannot only focus on dectect
 
 Tanking this into account, our application consists in showcasting the advantages of the detection models within Intel's OpenVINO toolkit applied for recognizing driver's behavior looking to be able to anticipate potentially incidents due to, i.e, drowsiness status, scattered attention, etc.
 
-In this sense, OpenVINO detection models allow to identify facial landmarks and define them as point of interest that will help us to executing the following scenarios:
+In this sense, we also use external detection models that might be optimized when being integrated with OpenVINO, that will help us to executing the following scenarios:
 * Drowsiness detection
 * Yawn detection
 * Gaze attention detection
