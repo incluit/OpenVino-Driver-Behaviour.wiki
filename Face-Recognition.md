@@ -8,7 +8,10 @@ From this point, we separete the face recognition into two processes: First this
 
 By using these points of interest -6 for each eye and 6 for the mouth- we are able to calculate what is called 'Eye Aspect Ratio (EAR)' that provides us two (2) values for eye/mouth open or close respectively. Those values will be crucial for detecting and notifying about what we have defined as "Drowsiness Detection".
 
-## Drowsiness state detection
+## Drowsiness detection
+Under our business logic a Drowsiness State implies a combination of the amount of blinks detected and their frequency, plus the amount of yawns detected during a determine time frame.
+
+Regarding blinking detection, once we have a positive detection for blink, by using the mentioned external model we are being able to quantify the amount of blinks and to calculate their duration in order to differentiate 
 
 
 
