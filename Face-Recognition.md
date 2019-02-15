@@ -11,7 +11,7 @@ By using these points of interest -6 for each eye and 6 for the mouth- we are ab
 ## Drowsiness detection
 Under our business logic a Drowsiness State implies a combination of the amount of blinks detected and their frequency, plus the amount of yawns detected during a determine time frame.
 
-Regarding blinking detection, once we have a positive detection for blink, by using the mentioned external model we are being able to quantify the amount of blinks and to calculate their duration in order to differentiate 
+Regarding blinking detection, once we have a positive detection for blink, by using the mentioned external model we are being able to quantify the amount of blinks and to calculate their duration in order to determine the number of flashes and calculate their duration to differentiate when it is a regular flicker or a frequency sufficiently large to trigger the corresponding alarms.
 
 
 
