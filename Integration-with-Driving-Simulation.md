@@ -20,5 +20,6 @@ After installing ROS2, you will be able to build and to test your own packages b
 Next, it's time to configure the SDK plugin as described in the following link: [Building Instructions](https://github.com/brunodmt/ets_ros2).
 
 Finally, before launching the ATS, we recommend to open a new terminal console for running the Driver Assistance as it described in the our [Repository](https://github.com/incluit/OpenVino-Driver-Behaviour)
- 
+
+Here you have an example of the simulation, the SDK plugin and the Driver Assistance software while running simultaneously.
 
