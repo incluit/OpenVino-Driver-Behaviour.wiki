@@ -23,3 +23,4 @@ Finally, before launching the ATS, we recommend to open a new terminal console f
 
 Here you have an example of the simulation, the SDK plugin and the Driver Assistance software while running simultaneously.
 
+![simulation](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/simulator.gif)
