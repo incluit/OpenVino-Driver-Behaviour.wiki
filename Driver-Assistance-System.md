@@ -27,3 +27,38 @@ If you turn off the engine, "Driver Assistance System" stops.
 If the compilation don't include the simulator, Driver Assistance System starts automatically.
 
 # Behavior Detection Events
+
+The system has 2 alarm systems according to the behavior of the driver, one for drowsiness and other for distraction.
+
+The logics for each of the alarms are the following:
+
+## ALARM LOGIC WITH SIMULATOR
+### Distraction Alarm
+
+1. "Eye out of road" detected (inferred by Head Position) when [GearStatus = Driving] and [VehicleSpeed > 5 kmh].
+2. "Eye out of road" not detected (inferred by Head Position) when Gear Status = Reverse.
+3. "Eye out of road" not detected (inferred by Head Position) when Gear Status = Parking.
+4. "Stop looking at (...)" detection (inferred by Head Position) when [GearStatus = Driving] and [VehicleSpeed > 2 kmh].
+5. "Stop looking at (...)" detection (inferred by Head Position) when [GearStatus = Reverse] and [VehicleSpeed > 2 kmh].
+6. "Stop looking at (...)" not detected (inferred by Head Position) when [GearStatus = Parking].
+
+At each detection: Low Alarm Sound + Report Event.
+
+### Drowsiness Alarm
+
+Alarm Level (VUmeter in Dashboard)
+* 0% - 40% -> Normal Drowsiness (Green)
+* 40% - 70% -> Drowsiness Warning (Yellow) -> Low Alarm Sound + Report Event
+* 70% - 100% -> Critical drowsiness (Red) -> High Alarm Sound + Report Event
+
+Alarm Level Logic
+Consideration:
+* Max Drowsiness value: 100.
+* Every second without event: Subtract 0.5 from the total
+Normal Drowsiness condition:
+* Yawn: 10
+* Blink: 5 * msegs / 1000
+Warning and Critical condition:
+* Yawn: 5
+* Blink: 10 * msegs /1000
+* Header: 30
