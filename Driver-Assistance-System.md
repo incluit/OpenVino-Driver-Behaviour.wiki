@@ -46,19 +46,19 @@ At each detection: Low Alarm Sound + Report Event.
 
 ### Drowsiness Alarm
 
-Alarm Level (VUmeter in Dashboard)
+**Alarm Level (VUmeter in Dashboard)**
 * 0% - 40% -> Normal Drowsiness (Green)
 * 40% - 70% -> Drowsiness Warning (Yellow) -> Low Alarm Sound + Report Event
 * 70% - 100% -> Critical drowsiness (Red) -> High Alarm Sound + Report Event
 
-Alarm Level Logic
+**Alarm Level Logic**
 Consideration:
 * Max Drowsiness value: 100.
 * Every second without event: Subtract 0.5 from the total
-Normal Drowsiness condition:
+**Normal Drowsiness condition:**
 * Yawn: 10
 * Blink: 5 * msegs / 1000
-Warning and Critical condition:
+**Warning and Critical condition:**
 * Yawn: 5
 * Blink: 10 * msegs /1000
 * Header: 30
