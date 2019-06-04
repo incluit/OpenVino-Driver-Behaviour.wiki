@@ -55,9 +55,11 @@ At each detection: Low Alarm Sound + Report Event.
 Consideration:
 * Max Drowsiness value: 100.
 * Every second without event: Subtract 0.5 from the total
+
 **Normal Drowsiness condition:**
 * Yawn: 10
 * Blink: 5 * msegs / 1000
+
 **Warning and Critical condition:**
 * Yawn: 5
 * Blink: 10 * msegs /1000
