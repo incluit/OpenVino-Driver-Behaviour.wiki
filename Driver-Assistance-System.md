@@ -53,7 +53,7 @@ At each detection: Low Alarm Sound + Report Event.
 
 **Alarm Level Logic**
 
-Consideration:
+**Consideration:**
 * Max Drowsiness value: 100.
 * Every second without event: Subtract 0.5 from the total
 
