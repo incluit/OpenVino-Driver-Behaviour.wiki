@@ -30,7 +30,7 @@ If the compilation don't include the simulator, Driver Assistance System starts 
 
 The system has 2 alarm systems according to the behavior of the driver, one for drowsiness and other for distraction.
 
-The logics for each of the alarms are the following:
+The logics for each of the alarms are the following.
 
 ## Alarm Logic with Simulator
 ### Distraction Alarm
