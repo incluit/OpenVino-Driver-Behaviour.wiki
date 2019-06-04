@@ -34,7 +34,6 @@ The logics for each of the alarms are the following.
 
 ## Alarm Logic with Simulator
 ### Distraction Alarm
-
 1. "Eye out of road" detected (inferred by Head Position) when [GearStatus = Driving] and [VehicleSpeed > 5 kmh].
 2. "Eye out of road" not detected (inferred by Head Position) when Gear Status = Reverse.
 3. "Eye out of road" not detected (inferred by Head Position) when Gear Status = Parking.
@@ -56,6 +55,7 @@ At each detection: Low Alarm Sound + Report Event.
 **Consideration:**
 * Max Drowsiness value: 100.
 * Every second without event: Subtract 0.5 from the total
+* The values are increased only if GearStatus is different from parking.
 
 **Normal Drowsiness condition:**
 * Yawn: 10
@@ -63,7 +63,7 @@ At each detection: Low Alarm Sound + Report Event.
 
 **Warning and Critical condition:**
 * Yawn: 5
-* Blink: 10 * msegs /1000
+* Blink: 10 * msegs / 1000
 * Header: 30
 
 ## Alarm Logic without Simulator
