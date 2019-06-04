@@ -32,7 +32,8 @@ The system has 2 alarm systems according to the behavior of the driver, one for 
 
 The logics for each of the alarms are the following:
 
-## Distraction Alarm
+## Alarm Logic with Simulator
+### Distraction Alarm
 
 1. "Eye out of road" detected (inferred by Head Position) when [GearStatus = Driving] and [VehicleSpeed > 5 kmh].
 2. "Eye out of road" not detected (inferred by Head Position) when Gear Status = Reverse.
@@ -43,7 +44,7 @@ The logics for each of the alarms are the following:
 
 At each detection: Low Alarm Sound + Report Event.
 
-## Drowsiness Alarm
+### Drowsiness Alarm
 
 Alarm Level (VUmeter in Dashboard)
 * 0% - 40% -> Normal Drowsiness (Green)
@@ -61,3 +62,7 @@ Warning and Critical condition:
 * Yawn: 5
 * Blink: 10 * msegs /1000
 * Header: 30
+
+## Alarm Logic without Simulator
+* Driver Assistance System starts directly.
+* Alarm Distraction: It works, but it does not use the data of the truck.
