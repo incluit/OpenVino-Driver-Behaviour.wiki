@@ -32,8 +32,7 @@ The system has 2 alarm systems according to the behavior of the driver, one for 
 
 The logics for each of the alarms are the following:
 
-## ALARM LOGIC WITH SIMULATOR
-### Distraction Alarm
+## Distraction Alarm
 
 1. "Eye out of road" detected (inferred by Head Position) when [GearStatus = Driving] and [VehicleSpeed > 5 kmh].
 2. "Eye out of road" not detected (inferred by Head Position) when Gear Status = Reverse.
@@ -44,7 +43,7 @@ The logics for each of the alarms are the following:
 
 At each detection: Low Alarm Sound + Report Event.
 
-### Drowsiness Alarm
+## Drowsiness Alarm
 
 Alarm Level (VUmeter in Dashboard)
 * 0% - 40% -> Normal Drowsiness (Green)
