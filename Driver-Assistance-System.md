@@ -10,9 +10,9 @@ Once enabled, the system's functional logic continues filtering vehicle's data i
 
 Once the simulator is integrated correctly, the system can use the "Vehicle Data" to determine logics such as initializing Driver Assistance and establish different types of alarms.
 
-_If the compilation don't include the simulator, Driver Assistance System starts automatically._
-
 # Driver Assistance System Enablement
+
+## Driver Assistance System Enablement with Simulator
 To enable "Driver Assistance System" is necessary to have the ATS or ETS simulator open, and driving the corresponding truck.
 
 Pressing the "E" key turn on or turn off the engine respectively.
@@ -22,5 +22,8 @@ _Caution: If you have the "Detections Results" window open (which is generated w
 Once the truck engine is on, the "Driver Assistance System" starts
 
 If you turn off the engine, "Driver Assistance System" stops.
+
+## Driver Assistance System Enablement without Simulator
+If the compilation don't include the simulator, Driver Assistance System starts automatically.
 
 # Behavior Detection Events
