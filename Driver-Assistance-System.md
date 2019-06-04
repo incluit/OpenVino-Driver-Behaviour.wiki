@@ -55,7 +55,7 @@ At each detection: Low Alarm Sound + Report Event.
 **Consideration:**
 * Max Drowsiness value: 100.
 * Every second without event: Subtract 0.5 from the total
-* The values are increased only if GearStatus is different from parking.
+* The values are increased only if GearStatus is different of parking.
 
 **Normal Drowsiness condition:**
 * Yawn: 10
