@@ -23,7 +23,7 @@ Once the truck engine is on, the "Driver Assistance System" starts
 
 If you turn off the engine, "Driver Assistance System" stops.
 
-image::https://github.com/incluit/OpenVino-For-SmartCity/blob/master/images/DAS_Enablement.gif[Enablement]
+![Enablement](https://github.com/incluit/OpenVino-For-SmartCity/blob/master/images/DAS_Enablement.gif)
 
 ## Driver Assistance System Enablement without Simulator
 If the compilation don't include the simulator, Driver Assistance System starts automatically.
@@ -43,9 +43,9 @@ The logics for each of the alarms are the following.
 5. "Stop looking at (...)" detection (inferred by Head Position) when [GearStatus = Reverse] and [VehicleSpeed > 2 kmh].
 6. "Stop looking at (...)" not detected (inferred by Head Position) when [GearStatus = Parking].
 
-image::https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/Behavior%20Events%20Recognition.gif[Events]
-
 At each detection: Low Alarm Sound + Report Event.
+
+![Events](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/Behavior%20Events%20Recognition.gif)
 
 ### Drowsiness Alarm
 
