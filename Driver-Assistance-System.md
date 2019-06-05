@@ -15,13 +15,15 @@ Once the simulator is integrated correctly, the system can use the "Vehicle Data
 ## Driver Assistance System Enablement with Simulator
 To enable "Driver Assistance System" is necessary to have the ATS or ETS simulator open, and driving the corresponding truck.
 
-Pressing the "E" key turn on or turn off the engine respectively.
+Pressing the `E` key turn on or turn off the engine respectively.
 
 _Caution: If you have the "Detections Results" window open (which is generated when running our development), take special care in not pressing any key, because it stops the execution._
 
 Once the truck engine is on, the "Driver Assistance System" starts
 
 If you turn off the engine, "Driver Assistance System" stops.
+
+image::https://github.com/incluit/OpenVino-For-SmartCity/blob/master/images/DAS_Enablement.gif[Enablement]
 
 ## Driver Assistance System Enablement without Simulator
 If the compilation don't include the simulator, Driver Assistance System starts automatically.
@@ -40,6 +42,8 @@ The logics for each of the alarms are the following.
 4. "Stop looking at (...)" detection (inferred by Head Position) when [GearStatus = Driving] and [VehicleSpeed > 2 kmh].
 5. "Stop looking at (...)" detection (inferred by Head Position) when [GearStatus = Reverse] and [VehicleSpeed > 2 kmh].
 6. "Stop looking at (...)" not detected (inferred by Head Position) when [GearStatus = Parking].
+
+image::https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/Behavior%20Events%20Recognition.gif[Events]
 
 At each detection: Low Alarm Sound + Report Event.
 
