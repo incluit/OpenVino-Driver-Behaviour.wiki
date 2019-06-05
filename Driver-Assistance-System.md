@@ -23,7 +23,7 @@ Once the truck engine is on, the "Driver Assistance System" starts
 
 If you turn off the engine, "Driver Assistance System" stops.
 
-![Enablement](https://github.com/incluit/OpenVino-For-SmartCity/blob/master/images/DAS_Enablement.gif)
+![Enablement](hhttps://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/DAS_Enablement.gif)
 
 ## Driver Assistance System Enablement without Simulator
 If the compilation don't include the simulator, Driver Assistance System starts automatically.
