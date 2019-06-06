@@ -18,18 +18,8 @@ On the other hand, Driver Assistence System enablement can be executed along wit
 
 In first instance, given the driving simulation (using ROS2 plug-in) is set up and running, the Driver Assistance System will be paired to the vehicle's ignition status. While in the simulation, by pressing the `E` key the user will be able to "Turn on/Turn off" the vehicle's engine respectively. Once the engine is started, Driver Assistance System will initiate performing a driver's facial recognition in order to verify the person within the cockpit is an authorized driver. For this, we compare the face detected with a photo stored in a "Authorized drivers Data Base" (check [Driver Recognition](https://github.com/incluit/OpenVino-Driver-Behaviour#driver-recognition), and if they match, the Driver Assistance System will proceed to driver's behavior detection.
 
-The use case for handling "Unauthorized Driver" detection is currently under development
+The use case for handling "Unauthorized Driver" detection is currently under development.
 
 _Caution: If you have the "Detections Results" window open (which is generated when running our development), take special care in not pressing any key, because it stops the execution._
 
 ![Enablement](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/DAS_Enablement.gif)
-
-## Driver Assistance System Enablement without Simulator
-If the compilation don't include the simulator, Driver Assistance System starts automatically.
-
-# Behavior Detection Events
-
-The system has 2 alarm systems according to the behavior of the driver, one for drowsiness and other for distraction.
-
-The logics for each of the alarms are the following.
-
