@@ -11,17 +11,16 @@ Once enabled, the system's functional logic continues filtering vehicle's data i
 Once the simulator is integrated correctly, the system can use the "Vehicle Data" to determine logics such as initializing Driver Assistance and establish different types of alarms.
 
 # Driver Assistance System Enablement
+Currently, the Driver Assistance System has different enabling option depending on the usage purposes. 
+On the one hand, by following the "[Usage](https://github.com/incluit/OpenVino-Driver-Behaviour#usage)" instructions described in our Installation Guide, the user will be able to run the system through a console terminal, independently from the simulation, being able to validate all recognition models implemented. You will find not only example images/videos  but also the required command lines for running the system using your own camera device.
 
-## Driver Assistance System Enablement with Simulator
-To enable "Driver Assistance System" is necessary to have the ATS or ETS simulator open, and driving the corresponding truck.
+On the other hand, Driver Assistence System enablement can be executed along with the driving simulation, in order to relate enablement conditions to the available vehicle data, such as the vehicle ignition status. For further instructions on how to set up the driving simulation, please refer to the following [link](https://github.com/incluit/OpenVino-Driver-Behaviour/wiki/Integration-with-Driving-Simulation).
 
-Pressing the `E` key turn on or turn off the engine respectively.
+In first instance, given the driving simulation (using ROS2 plug-in) is set up and running, the Driver Assistance System will be paired to the vehicle's ignition status. While in the simulation, by pressing the `E` key the user will be able to "Turn on/Turn off" the vehicle's engine respectively. Once the engine is started, Driver Assistance System will initiate performing a driver's facial recognition in order to verify the person within the cockpit is an authorized driver. For this, we compare the face detected with a photo stored in a "Authorized drivers Data Base" (check [Driver Recognition](https://github.com/incluit/OpenVino-Driver-Behaviour#driver-recognition), and if they match, the Driver Assistance System will proceed to driver's behavior detection.
+
+The use case for handling "Unauthorized Driver" detection is currently under development
 
 _Caution: If you have the "Detections Results" window open (which is generated when running our development), take special care in not pressing any key, because it stops the execution._
-
-Once the truck engine is on, the "Driver Assistance System" starts
-
-If you turn off the engine, "Driver Assistance System" stops.
 
 ![Enablement](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/DAS_Enablement.gif)
 
@@ -34,42 +33,3 @@ The system has 2 alarm systems according to the behavior of the driver, one for 
 
 The logics for each of the alarms are the following.
 
-## Alarm Logic with Simulator
-### Distraction Alarm
-1. "Eye out of road" detected (inferred by Head Position) when [GearStatus = Driving] and [VehicleSpeed > 5 kmh].
-2. "Eye out of road" not detected (inferred by Head Position) when Gear Status = Reverse.
-3. "Eye out of road" not detected (inferred by Head Position) when Gear Status = Parking.
-4. "Stop looking at (...)" detection (inferred by Head Position) when [GearStatus = Driving] and [VehicleSpeed > 2 kmh].
-5. "Stop looking at (...)" detection (inferred by Head Position) when [GearStatus = Reverse] and [VehicleSpeed > 2 kmh].
-6. "Stop looking at (...)" not detected (inferred by Head Position) when [GearStatus = Parking].
-
-At each detection: Low Alarm Sound + Report Event.
-
-![Events](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/Behavior%20Events%20Recognition.gif)
-
-### Drowsiness Alarm
-
-**Alarm Level (VUmeter in Dashboard)**
-* 0% - 40% -> Normal Drowsiness (Green)
-* 40% - 70% -> Drowsiness Warning (Yellow) -> Low Alarm Sound + Report Event
-* 70% - 100% -> Critical drowsiness (Red) -> High Alarm Sound + Report Event
-
-**Alarm Level Logic**
-
-**Consideration:**
-* Max Drowsiness value: 100.
-* Every second without event: Subtract 0.5 from the total
-* The values are increased only if GearStatus is different of parking.
-
-**Normal Drowsiness condition:**
-* Yawn: 10
-* Blink: 5 * msegs / 1000
-
-**Warning and Critical condition:**
-* Yawn: 5
-* Blink: 10 * msegs / 1000
-* Header: 30
-
-## Alarm Logic without Simulator
-* Driver Assistance System starts directly.
-* Alarm Distraction: It works, but it does not use the data of the truck.
