@@ -4,7 +4,7 @@ Furthermore, "Driver Assistance System" uses information from the vehicle (curre
 
 Once enabled, the system's functional logic continues filtering vehicle's data in order to decide when a detected behavior should be considered as relevant in terms of potential dangerousness. 
 
-(To see more about Drowsiness and Distraction status indicators and values please check Alarm System)
+(To see more about Drowsiness and Distraction status indicators and values please check [Alarm Notification System](https://github.com/incluit/OpenVino-Driver-Behaviour/wiki/7-Alarm-Notification-System))
 
 Once the simulator is integrated correctly, the system can use the "Vehicle Data" to determine logics such as initializing Driver Assistance and establish different types of alarms.
 
