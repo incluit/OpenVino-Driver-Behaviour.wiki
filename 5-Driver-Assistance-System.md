@@ -25,13 +25,22 @@ _Caution: If you have the "Detections Results" window open (which is generated w
 # Behavior Events Recognition
 In order to enhance our inferencing accurancy, we have defined different functional rules within our system's logic that use vehicle's data to understand when and how to manage the detection process (take into account that this will only work when Driver Assistance is running along with the driving simulation). In this matter, we have chosen to focus mainly in the vehicle's speed and gear status.
 
-1. When talking about Drowsiness State Detection, we will consider specifically the gear status. For example:
+### Drowsiness State
+When talking about Drowsiness State Detection, we will consider specifically the gear status. For example:
 * Given the [gearStatus=Driving], when the user blinks/yawns repeatedly, then the Drivers Assistance System will detect this facial expressions as Drowsiness Status indicators.  
+* Given the [gearStatus=Reverse], when the user blinks/yawns repeatedly, then the Drivers Assistance System will detect this facial expressions as Drowsiness Status indicators.  
 * Given the [gearStatus=Parking], when the user blinks/yawns repeatedly, then the Drivers Assistance System will not detect any Drowsiness Status indicator due to as the car is parked the driver's behavior do not represent a potential dangerous situation. 
 
-2. For the Distraction State Detection, we will take into account the not only the gear status but the vehicle's speed as well. For example:
+### Distraction State
+For the Distraction State Detection, we will take into account the not only the gear status but the vehicle's speed as well. For example:
+1. **Eyes out of the Road**
 * Given the [gearStatus=Driving] and the [vehicleSpeed>5km/h], when the user moves the head to a side, then the Driver Assistance System will detect an "Eyes Out Of Road" event.
 * Given the [gearStatus=Reverse] and the [vehicleSpeed>5km/h], when the usermoves the head to a side, then the Driver Assistance System will not detect an "Eyes Out Of Road" event, due to it is expected that when the vehicle moves in reverse the driver will look to the sides.
+* Given the [gearStatus=Parking], when the usermoves the head to a side, then the Driver Assistance System will not detect any "Eyes Out Of Road" event.
 
+2. **Stop looking at (...)**
+* Given the [gearStatus=Driving] and the [vehicleSpeed>2km/h], when the user moves the head to a side, then the Driver Assistance System will detect an "Stop looking at (...)" event.
+* Given the [gearStatus=Reverse] and the [vehicleSpeed>2km/h], when the user moves the head to a side, then the Driver Assistance System will detect an "Stop looking at (...)" event.
+* Given the [gearStatus=Parking], when the usermoves the head to a side, then the Driver Assistance System will not detect any "Stop looking at (...)" event.
 
 
