@@ -38,6 +38,10 @@ For the Distraction State Detection, we will take into account the not only the 
 * Given the [gearStatus=Reverse] and the [vehicleSpeed>5km/h], when the usermoves the head to a side, then the Driver Assistance System will not detect an "Eyes Out Of Road" event, due to it is expected that when the vehicle moves in reverse the driver will look to the sides.
 * Given the [gearStatus=Parking], when the usermoves the head to a side, then the Driver Assistance System will not detect any "Eyes Out Of Road" event.
 
+![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/EOTR-1.gif)
+![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/EOTR-2.gif)
+![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/EOTR-3.gif)
+
 2. **Stop looking at (...)**
 * Given the [gearStatus=Driving] and the [vehicleSpeed>2km/h], when the user moves the head to a side, then the Driver Assistance System will detect an "Stop looking at (...)" event.
 * Given the [gearStatus=Reverse] and the [vehicleSpeed>2km/h], when the user moves the head to a side, then the Driver Assistance System will detect an "Stop looking at (...)" event.
