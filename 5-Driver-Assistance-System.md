@@ -2,9 +2,7 @@
 
 Furthermore, "Driver Assistance System" uses information from the vehicle (currently we are extracting vehicle data by using a ROS plug-in running along the Driving Simulation), that is filtered through functional logic for identifying specific vehicle's statuses in order to determine wheter if the system must be enabled/disabled.
 
-Once enabled, the system's functional logic continues filtering vehicle's data in order to decide when a detected behavior should be considered as relevant in terms of potential dangerousness, for example:
-* Given the [gearStatus=Reverse], when the user's [headPosition] changes to each side taking the eyes out of the road in front, the Driver Assistance System should not raise an alarm [EyesOutOfRoad] due to it is expected that when the vehicle moves in reverse the driver will look to the sides.
-* Given the [gearStatus=Driving] and the [vehicleSpeed>5km/h], when the user blinks/yawns repeatedly, the Drivers Assistance System will detect this facil expressions as Drowsiness Status indicators. Once the Drowsiness Status reaches specific values, the system will raise an alarm notification 
+Once enabled, the system's functional logic continues filtering vehicle's data in order to decide when a detected behavior should be considered as relevant in terms of potential dangerousness. 
 
 (To see more about Drowsiness and Distraction status indicators and values please check Alarm System)
 
@@ -25,3 +23,15 @@ _Caution: If you have the "Detections Results" window open (which is generated w
 ![Enablement](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/DAS_Enablement.gif)
 
 # Behavior Events Recognition
+In order to enhance our inferencing accurancy, we have defined different functional rules within our system's logic that use vehicle's data to understand when and how to manage the detection process (take into account that this will only work when Driver Assistance is running along with the driving simulation). In this matter, we have chosen to focus mainly in the vehicle's speed and gear status.
+
+1. When talking about Drowsiness State Detection, we will consider specifically the gear status. For example:
+* Given the [gearStatus=Driving], when the user blinks/yawns repeatedly, then the Drivers Assistance System will detect this facial expressions as Drowsiness Status indicators.  
+* Given the [gearStatus=Parking], when the user blinks/yawns repeatedly, then the Drivers Assistance System will not detect any Drowsiness Status indicator due to as the car is parked the driver's behavior do not represent a potential dangerous situation. 
+
+2. For the Distraction State Detection, we will take into account the not only the gear status but the vehicle's speed as well. For example:
+* Given the [gearStatus=Driving] and the [vehicleSpeed>5km/h], when the user moves the head to a side, then the Driver Assistance System will detect an "Eyes Out Of Road" event.
+* Given the [gearStatus=Reverse] and the [vehicleSpeed>5km/h], when the usermoves the head to a side, then the Driver Assistance System will not detect an "Eyes Out Of Road" event, due to it is expected that when the vehicle moves in reverse the driver will look to the sides.
+
+
+
