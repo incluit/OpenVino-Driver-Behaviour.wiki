@@ -12,7 +12,7 @@ Alarm Level
 * 40%-70% -> Warning State (Yellow) -> Low Alarm Sound + Report Event.
 * 70%-100% -> Critical State (Red) -> High Alarm Sound + Report Event.
 
-**Note:** _for event reporting, check Dashboard System's page (still under development)._
+**Note:** _for event reporting, check [Dashboard and Reporting System](https://github.com/incluit/OpenVino-Driver-Behaviour/wiki/8-Dashboard-and-Reporting-System)'s page (still under development)._
 
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/VUmeter.png)
 
