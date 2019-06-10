@@ -22,12 +22,12 @@ Therefore, to manage the increase / decrease in the value of the VU meters -incl
 2. For "Non-significant Behavior"
 * Yawn = 10pts
 * Blink = 5pts * msegs / 1000
-* [Distraction Mode values under definition]
+* _[Distraction Mode values under definition]_
 3. For "Warning" and "Critical" condition:
 * Yawn = 5pts
 * Blink = 10pts * msegs / 1000
 * Front Head Movement = 30pts
-* [Distraction Mode values under definition]
+* _[Distraction Mode values under definition]_
 4. Meassure Decreasement: for each second without event the system will subtract 0.5pts from the total.
 
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/Alarm.gif)
