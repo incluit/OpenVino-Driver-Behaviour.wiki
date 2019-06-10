@@ -8,9 +8,11 @@ On the other hand, there is an audible solution that will increase its intensity
 Due to this, we have defined the following threshold and the related actios to be taken:
 
 Alarm Level 
-* 0% - 40% -> Non-significant Behavior (Green)
-* 40% - 70% -> Drowsiness/Distraction State Warning (Yellow) -> Low Alarm Sound + Report Event.
-* 70% - 100% -> Critical Drowsiness/Distraction State (Red) -> High Alarm Sound + Report Event.
+* 0%-40% -> Non-significant Behavior (Green)
+* 40%-70% -> Warning State (Yellow) -> Low Alarm Sound + Report Event.
+* 70%-100% -> Critical State (Red) -> High Alarm Sound + Report Event.
+
+Note: for event reporting, check Dashboard System's page (still under development).
 
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/VUmeter.png)
 
