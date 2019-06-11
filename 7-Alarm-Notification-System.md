@@ -28,7 +28,7 @@ Therefore, to manage the increase / decrease in the value of the VU meters -incl
 * Blink = 10pts * msegs / 1000
 * Front Head Movement = 30pts
 * _[Distraction Mode values under definition]_
-4. Meassure Decreasement: for each second without event the system will subtract 0.5pts from the total.
+4. Meassure Decreasement: for each second without event the system will subtract 1pts from the total.
 
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/Alarm.gif)
 
