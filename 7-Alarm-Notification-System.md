@@ -18,7 +18,7 @@ Alarm Level
 
 Therefore, to manage the increase / decrease in the value of the VU meters -including the intermediate states-, each behavior will have an assigned value that will have an impact on the dangerousness measure, positively or negatively, as appropriate. Next, the some definitions regarding what's mentioned:
 
-1. Maximun Drowsiness/Distraction value = 100pts
+1. Maximum Drowsiness/Distraction value = 100pts
 2. For "Non-significant Behavior"
 * Yawn = 10pts
 * Blink = 5pts * msegs / 1000
@@ -33,7 +33,3 @@ Therefore, to manage the increase / decrease in the value of the VU meters -incl
 4. Meassure Decreasement: for each second without event the system will subtract 1pts from the total.
 
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/Alarm.gif)
-
-
-
-
