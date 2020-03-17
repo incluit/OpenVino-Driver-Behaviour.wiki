@@ -1,4 +1,4 @@
-Welcome to the OpenVino-Driver-Behaviour wiki!
+Welcome to the OpenVino's Driver Assistance wiki!
 
 1. [Introduction](https://github.com/incluit/OpenVino-Driver-Behaviour/wiki/1--Introduction)
 2. [Facial Recognition](https://github.com/incluit/OpenVino-Driver-Behaviour/wiki/2--Face-Recognition)
