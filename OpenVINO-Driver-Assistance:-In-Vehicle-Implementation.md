@@ -3,6 +3,7 @@ OpenVINO Driver Assistance is a Computer Vision system based on Machine Learning
 This document defines the scope of the in-vehicle implementation PoC of the OpenVINO Driver Assistance System.
 
 
+
 ### Objectives
 1. To validate End-to-End System Integration: Mechanical-Electrical-Hardware-Software
 2. To learn about the challenges of real life mechanical and electrical installations:
@@ -58,8 +59,6 @@ This document defines the scope of the in-vehicle implementation PoC of the Open
 4. Retrospective Meeting 
 5. Publishing and Update of repositories.
 
-### Result Analysis
-(Under development)
 
 
 
