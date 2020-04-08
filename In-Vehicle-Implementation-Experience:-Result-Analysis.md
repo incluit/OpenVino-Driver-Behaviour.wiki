@@ -2,6 +2,7 @@
 We faced several challenges when trying to integrate our lab-developed and tested solution to a real truck. Mechanical limitations (PC location, attachment possibilities, ventilation conditions) and electrical installation concerns led us to make a limited and controlled test (15 minutes’ time driving around the neighborhood). 
 The truck used for the test is used for small, short range freight services. In order not to create hazard due to the installation of the device permanently and not to impact the business, we decided to go with a removable installation, for which we took several shortcuts that in a product-long term installation would not have been possible. 
 
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/camion.jpg)
 
 
@@ -16,8 +17,11 @@ The in-vehicle implementation experience allowed us to validate several aspects 
 There was limited space available to install the computer (under the passenger seat only) with few fixation possibilities and scarce air flow. We decided to place the computer on the floor mat, monitored by one of the engineers during the test.
 
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/underseat1.jpg)
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/underseat%202.jpg)
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/truck%20malt.jpg)
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/driver%20position%201.jpg)
 
 
@@ -26,7 +30,9 @@ There was limited space available to install the computer (under the passenger s
 * 12V and ignition connections were made to power Nexcom ATC8010-7A computer used during the test. We utilized a start-up script for the automatic setup of the Driver Assistance system initialization environment as well as the system’s automatic suspension whenever the truck’s ignition went off.
 
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/device%20installation%202.jpg)
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/device%20installation%203.jpg)
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/device%20installation%204.jpg)
 
 ### Connectivity
@@ -34,7 +40,9 @@ There was limited space available to install the computer (under the passenger s
 * **Internet Connection**– In order to ensure connectivity throughout the duration of the test, we decided to connect to the internet by using a Wi-Fi USB Dongle connected to a Cellular acting as a Wifi Hotspot.
 
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/device%20installation%205.jpg)
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/Device%20control%201.jpg)
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/device%20installation1.jpg)
 
 * **GPS Connection** – Nexcom’s ATC8010-7A native GPS was used as the provider of the truck’s positioning service.
@@ -44,17 +52,23 @@ There was limited space available to install the computer (under the passenger s
 The USB camera was placed on the dashboard, behind the steering wheel (80cm – 100cm approximate away from Driver’s head). 
 
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/camera%20position%201.jpg)
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/camera%20position%202.jpg)
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/camera%20position%203.jpg)
 
 2. **Driver Action Recognition:**
 The USB camera was placed on the dashboard in front of the passenger seat, facing the driver’s position, allowing to have a wide capture of the driver’s complete upper body position.
 
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/camera%20position%204.jpg)
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/camera%20position%205.jpg)
 
 3. **CAN Connection:**
 The truck used for the test lacked a standard OBD-2 connector, thus the CAN bus information was replaced by a simulation.
+
+
 ![](https://github.com/incluit/OpenVino-Driver-Behaviour/blob/master/img/can%20bus%20connector.jpg)
 
 ### Test conditions and execution
