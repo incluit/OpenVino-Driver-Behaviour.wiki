@@ -17,7 +17,7 @@ Once we have installed the ATS, we will need to configure ROS2 by following the 
 
 After installing ROS2, you will be able to build and to test your own packages by using [Colcon](https://index.ros.org/doc/ros2/Tutorials/Colcon-Tutorial/).
 
-Next, it's time to configure the SDK plugin as described in the following link: [Building Instructions](https://github.com/brunodmt/ets_ros2).
+Next, it's time to configure the SDK plugin as described in the following link: [Building Instructions](https://github.com/HernanG234/ets_ros2).
 
 Finally, before launching the ATS, we recommend to open a new terminal console for running the Driver Assistance as it described in the our [Repository](https://github.com/incluit/OpenVino-Driver-Behaviour)
 
